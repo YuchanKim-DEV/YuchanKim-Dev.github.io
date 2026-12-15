@@ -4,6 +4,7 @@ date: 2026-12-15 15:05:00 +0900
 categories: [알고리즘 연습, 백트래킹]
 tags: [java, codetree, backtracking, recursion, grid]
 ---
+{% raw %}
 
 - 문제 링크: 코드트리 강력한 폭발
 - 파일 경로: `src/main/java/coding_test/백트래킹/CT_강력한폭발.java`
@@ -115,3 +116,4 @@ void bomb(int idx) {
 ```
 
 범위 검사를 한쪽에만 쓰는 실수가 사라진다. 끝에서 N²를 훑는 대신 `count`를 같이 들고 가는 방법도 있다(칠하다 0→1이 되면 `count++`, 되돌리다 1→0이 되면 `count--`). 핵심은 같다. 유찬 님 최종 풀이도 이 구조다.
+{% endraw %}
